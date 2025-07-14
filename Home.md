@@ -649,7 +649,7 @@ success
 |&emsp;&emsp;orderId|商户订单号|string||
 |&emsp;&emsp;param|额外参数|string||
 |&emsp;&emsp;sign|sign|string||
-|&emsp;&emsp;sign|utr|string||
+|&emsp;&emsp;utr|utr|string||
 |&emsp;&emsp;status|入款状态（0:失败,1:成功）|string||
 
 
