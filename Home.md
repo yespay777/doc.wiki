@@ -153,6 +153,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |&emsp;&emsp;amount|出款金额-字符串传递,避免损失精度|string||
 |&emsp;&emsp;commission|手续费|string||
 |&emsp;&emsp;orderId|商户订单号|string||
+|&emsp;&emsp;id|平台订单号|string||
 |msg|响应信息|string||
 
 
@@ -163,6 +164,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 	"data": {
 		"amount": "",
 		"commission": "",
+                "id": "",
 		"orderId": ""
 	},
 	"msg": ""
@@ -299,6 +301,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 |data|响应对象|JSONObject|JSONObject|
 |&emsp;&emsp;orderAmount|订单金额|string||
 |&emsp;&emsp;orderId|商户订单号|string||
+|&emsp;&emsp;id|平台订单号|string||
 |&emsp;&emsp;rechargeUrl|付款地址|string||
 |msg|响应信息|string||
 
@@ -310,6 +313,7 @@ key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://p
 	"data": {
 		"orderAmount": "",
 		"orderId": "",
+                "id": "",
 		"rechargeUrl": ""
 	},
 	"msg": ""
